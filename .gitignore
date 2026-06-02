@@ -1,0 +1,8 @@
+# 忽略编译生成的文件
+*.exe
+*.o
+*.obj
+*.out
+
+# 忽略 VS Code 本地配置
+.vscode/
